@@ -1,4 +1,4 @@
-
+Download Free plants vs brainrots smart Script for plants vs brainrots and experience the ultimate in gameplay enhancement with teleport and custom skins. Designed for gamers who
 
 
 
